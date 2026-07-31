@@ -37,7 +37,7 @@ function PhotoSlot({index, photo, onSelect}) {
 
 function PhotoSelect({photos, onSelect}){
   return (
-    <div className="grid grid-cols-3 gap-3">
+    <div className="grid max-w-lg grid-cols-3 gap-3">
       {photos.map((photo, index) => (
         <PhotoSlot key={index} index={index} photo={photo} onSelect={onSelect} />
       ))}

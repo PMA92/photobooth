@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils"
 
 function StripPicker({ photos, caption, selectedId, onSelect }) {
   return (
-    <div className="flex gap-6 overflow-x-auto py-1">
+    <div className="flex flex-nowrap gap-6 py-1">
       {STRIP_STYLES.map((style) => (
         <button key={style.id} type="button"
                 aria-pressed={style.id === selectedId}
